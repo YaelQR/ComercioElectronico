@@ -6,7 +6,7 @@ La [entrega técnica y evidencia por parcial](docs/technical-delivery.md) reúne
 
 El [estado de implementación por issue](docs/implementation-status.md) registra la auditoría del 14 de octubre, cierres verificados y criterios pendientes.
 
-Base de implementación del [issue #43](https://github.com/YaelQCI/ComercioElectronico/issues/43).
+Base de implementación del [issue #43](https://github.com/YaelQR/ComercioElectronico/issues/43).
 
 ## Requisitos y versiones
 
@@ -61,7 +61,7 @@ Este checkout solo contenía README.md: los HTML/CSS/images mencionados en los i
 
 ## Modelo y migraciones (#33)
 
-El esquema y la primera migración integral de [#33](https://github.com/YaelQCI/ComercioElectronico/issues/33) están preparados: 57 tablas con restricciones PostgreSQL y pruebas de integración. Procedimiento y alcance en [docs/database-migrations.md](docs/database-migrations.md). Las migraciones posteriores incluyen categorías, cajas de referencia, políticas en borrador y [28 artículos de demostración publicados con imágenes locales](docs/catalogo-demostracion.md). `db:seed` no duplica estos datos. Generar cliente o arrancar la aplicación fuera de Docker no migra automáticamente la base; Docker usa el servicio `migrate`.
+El esquema y la primera migración integral de [#33](https://github.com/YaelQR/ComercioElectronico/issues/33) están preparados: 57 tablas con restricciones PostgreSQL y pruebas de integración. Procedimiento y alcance en [docs/database-migrations.md](docs/database-migrations.md). Las migraciones posteriores incluyen categorías, cajas de referencia, políticas en borrador y [28 artículos de demostración publicados con imágenes locales](docs/catalogo-demostracion.md). `db:seed` no duplica estos datos. Generar cliente o arrancar la aplicación fuera de Docker no migra automáticamente la base; Docker usa el servicio `migrate`.
 
 Para aplicar la migración inicial en una base propia vacía: `npm run db:deploy`. Para cambios posteriores:
 

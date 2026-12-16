@@ -1,6 +1,6 @@
 # Arquitectura de The Fitness Stuff (#32)
 
-Versión 1, 13 de octubre de 2026. Este documento describe la versión local del repositorio; distingue capacidades ejecutables de contratos pendientes. Fuentes de decisiones: [#32](https://github.com/YaelQCI/ComercioElectronico/issues/32), [modelo revisado #33](database-model-source.md) y reglas de [AGENTS.md](../AGENTS.md).
+Versión 1, 13 de octubre de 2026. Este documento describe la versión local del repositorio; distingue capacidades ejecutables de contratos pendientes. Fuentes de decisiones: [#32](https://github.com/YaelQR/ComercioElectronico/issues/32), [modelo revisado #33](database-model-source.md) y reglas de [AGENTS.md](../AGENTS.md).
 
 ## Tecnologías y ejecución
 

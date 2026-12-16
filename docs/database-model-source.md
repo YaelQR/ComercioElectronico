@@ -21,7 +21,7 @@ El contenido siguiente es la copia publicada de modelo-base-de-datos.md; las ref
 
 # Modelo de datos de The Fitness Stuff
 
-Revisión del 13 de octubre de 2026. Especificación para PostgreSQL y Prisma; la aplicación y las migraciones todavía no están implementadas. Fuente de reglas aprobadas: `decisiones-base-de-datos.md`. Cobertura funcional: páginas estáticas y issues #1–#44 de `YaelQCI/ComercioElectronico`.
+Revisión del 13 de octubre de 2026. Especificación para PostgreSQL y Prisma; la aplicación y las migraciones todavía no están implementadas. Fuente de reglas aprobadas: `decisiones-base-de-datos.md`. Cobertura funcional: páginas estáticas y issues #1–#44 de `YaelQR/ComercioElectronico`.
 
 El objetivo es preparar una migración inicial de negocio coherente, después de configurar el stack en #43. No se puede garantizar que nunca harán falta migraciones: los cambios futuros se versionarán, sin modificar migraciones que ya hayan sido aplicadas en un entorno compartido.
 

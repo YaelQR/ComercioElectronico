@@ -1,6 +1,6 @@
 # Propuesta de negocio de The Fitness Stuff (#31)
 
-Versión 1 · 13 de octubre de 2026. Documento del proyecto académico, basado en las decisiones del equipo transcritas en [#31](https://github.com/YaelQCI/ComercioElectronico/issues/31), [plan #1](https://github.com/YaelQCI/ComercioElectronico/issues/1) y [modelo aprobado](database-model-source.md). Los originales E-commerce Project.pdf y Final Project.docx no están en este checkout; no se atribuyen aquí citas adicionales a esos archivos.
+Versión 1 · 13 de octubre de 2026. Documento del proyecto académico, basado en las decisiones del equipo transcritas en [#31](https://github.com/YaelQR/ComercioElectronico/issues/31), [plan #1](https://github.com/YaelQR/ComercioElectronico/issues/1) y [modelo aprobado](database-model-source.md). Los originales E-commerce Project.pdf y Final Project.docx no están en este checkout; no se atribuyen aquí citas adicionales a esos archivos.
 
 ## Oferta, público y modelo
 
@@ -43,9 +43,9 @@ Se propone medir visitas a catálogo, búsqueda sin resultados, avance producto 
 
 El proyecto necesita datos de contacto/entrega para cumplir pedidos y credenciales para cuentas. El diseño contempla hashes de contraseñas y tokens, autorización en servidor, sesiones revocables, cookies seguras, secretos privados, HTTPS y acceso mínimo. Stripe capturará las tarjetas; la tienda no guardará PAN/CVC. Estas decisiones se implementan y verifican en #23/#30/#36/#41; una tabla o variable de entorno no prueba que el control esté operativo.
 
-[#27](https://github.com/YaelQCI/ComercioElectronico/issues/27) debe publicar privacidad, términos, devoluciones y contacto aprobados, con versión/fecha. El responsable debe revisar obligaciones de venta, información comercial, importación/etiquetado, publicidad y tratamiento de datos aplicables antes de operar. Este documento no certifica cumplimiento legal ni sustituye esa revisión. Soft delete conserva historial y no equivale a atender una solicitud de privacidad.
+[#27](https://github.com/YaelQR/ComercioElectronico/issues/27) debe publicar privacidad, términos, devoluciones y contacto aprobados, con versión/fecha. El responsable debe revisar obligaciones de venta, información comercial, importación/etiquetado, publicidad y tratamiento de datos aplicables antes de operar. Este documento no certifica cumplimiento legal ni sustituye esa revisión. Soft delete conserva historial y no equivale a atender una solicitud de privacidad.
 
-[#28](https://github.com/YaelQCI/ComercioElectronico/issues/28) implementará las reglas acordadas: Price Match solicitado dentro de siete días con evidencia y revisión; devoluciones hasta treinta días desde entrega, con condiciones y excepciones por incidencia; inspección previa al reembolso y reparto original dinero/puntos. No se promete reembolso en cinco días ni resolución automática. Los textos públicos deben coincidir con las capacidades habilitadas.
+[#28](https://github.com/YaelQR/ComercioElectronico/issues/28) implementará las reglas acordadas: Price Match solicitado dentro de siete días con evidencia y revisión; devoluciones hasta treinta días desde entrega, con condiciones y excepciones por incidencia; inspección previa al reembolso y reparto original dinero/puntos. No se promete reembolso en cinco días ni resolución automática. Los textos públicos deben coincidir con las capacidades habilitadas.
 
 Envío gratis desde $1,499 MXN de productos tras ofertas/cupón y antes de puntos; por debajo se cobra la tarifa seleccionada sin recargo. Incluso gratis requiere caja y cobertura. Envia.com se limita a cotizar. Las estimaciones no son garantías; almacén, medidas y cajas requieren configuración real. La entrega local de la propuesta no autoriza un plazo fijo.
 
